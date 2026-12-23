@@ -1,0 +1,8 @@
+/* 설정 페이지와 제타 위에 띄우는 화면이 함께 쓰는 값. 2026-12-24 제타 웹의 스타일에서 가져왔다. */
+:root,
+:host {
+  --button: #3e3e41;
+  --primary: #6728ff;
+  --text: #fff;
+  --font: 'Pretendard Variable', -apple-system, system-ui, sans-serif;
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>표정 들킴</title>
+    <link rel="icon" href="/icons/icon.svg" />
+    <link rel="stylesheet" href="/src/options.css" />
+  </head>
+  <body>
+    <main>
+      <!-- data-face에 맞는 눈과 입만 보인다. -->
+      <svg id="face" data-face="neutral" viewBox="0 0 48 48" fill="none" stroke-width="3.5" stroke-linecap="round" aria-hidden="true">
+        <rect width="48" height="48" rx="12" />
+        <g class="neutral frown smile">
+          <circle cx="16.5" cy="20" r="3.25" />
+          <circle cx="31.5" cy="20" r="3.25" />
+        </g>
+        <path class="neutral" d="M15 31.5h18" />
+        <path class="smile" d="M14 29c4 7.5 16 7.5 20 0" />
+        <g class="surprise">
+          <circle cx="16.5" cy="19.5" r="4.5" />
+          <circle cx="31.5" cy="19.5" r="4.5" />
+          <circle cx="24" cy="34" r="4.5" />
+          <path d="M13 10.5c2-1.5 5-1.5 7 0M28 10.5c2-1.5 5-1.5 7 0" stroke-width="2.5" />
+        </g>
+        <path class="frown" d="M12 12.5l8 3.5M36 12.5l-8 3.5M17 34c4-3.5 10-3.5 14 0" />
+      </svg>
+
+      <h1 id="title" role="status"></h1>
+      <p id="text"></p>
+      <div id="progress" hidden><div id="bar"></div></div>
+
+      <button id="action" class="button" type="button"></button>
+      <a id="zeta" class="button" href="https://zeta-ai.io/ko" target="_blank" rel="noreferrer">제타로 가기</a>
+      <button id="link" type="button"></button>
+
+      <p id="privacy">
+        영상은 이 기기 안에서만 처리하고, 저장하거나 보내지 않아요. 표정을 설명한 문장은 메시지와 함께 제타로 전송되고 대화에 남아요.
+      </p>
+    </main>
+    <script type="module" src="/src/options.ts"></script>
+  </body>
+</html>
